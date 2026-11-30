@@ -1,0 +1,1 @@
+Orders arrive in batches. Duplicate orders share a receipt.
